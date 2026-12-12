@@ -1,0 +1,20 @@
+{
+  "name": "pyasn1_modules",
+  "package": "pyasn1-modules",
+  "version": "1.0.0",
+  "title": "مكتبة pyasn1_modules للغة APL",
+  "description": "مكتبة pyasn1_modules للغة APL. كلمات عربية للغة APL تلف حزمة pyasn1_modules.",
+  "entry": "pyasn1_modules_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyasn1-modules"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyasn1_modules"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyasn1_modules"
+}
