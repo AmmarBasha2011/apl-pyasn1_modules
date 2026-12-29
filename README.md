@@ -1,3 +1,5 @@
+Last updated: 2026-12-12
+
 # مكتبة pyasn1_modules للغة APL
 
 مكتبة pyasn1_modules للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyasn1_modules`.
